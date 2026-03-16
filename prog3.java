@@ -1,7 +1,7 @@
 public class AddTwoNumbers {
     public static void main(String[] args) {
         int number1 = 10;
-        int number2 = 20;
+        int number2 = 56;
         int sum;
 
         sum = number1 + number2;
